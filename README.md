@@ -26,7 +26,7 @@ contracts/CertificateVerification.sol   screenshots/   report/   TEST_RESULTS.md
 No real cryptocurrency, wallet, seed phrase, payment or real student data.
 
 ## Author
-Name: Gift Temoin · Class: L5 SOD A (World Mission High School) · Index: not provided — add from your school record · GitHub: `busi9970-hub` · Repository link: https://github.com/busi9970-hub/l5-sod-vacation-chain
+Name: Birashoboka Gift Temoin · Class: L5 SOD A (World Mission High School) · Index: not provided — add from your school record · GitHub: `busi9970-hub` · Repository link: https://github.com/busi9970-hub/l5-sod-vacation-chain
 
 ## Six push dates
 1 Wed 23/12/2026 (Day 1 setup) · 2 Fri 25/12/2026 (planned) · 3 Sun 27/12/2026 (planned) · 4 Wed 30/12/2026 (planned) · 5 Fri 01/01/2027 (planned) · 6 Sun 03/01/2027 (planned)
